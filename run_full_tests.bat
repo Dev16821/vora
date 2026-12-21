@@ -1,0 +1,1 @@
+@"C:\Users\Deviprasad\AppData\Local\Programs\Python\Python312\python.exe" -m pytest backend\tests\ -v --tb=short > C:\Users\Deviprasad\Desktop\projects\VORA\pytest_full.txt 2>&1

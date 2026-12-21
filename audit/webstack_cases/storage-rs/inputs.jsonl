@@ -1,0 +1,11 @@
+﻿{"fn": "normalize_url", "args": ["https://example.com"]}
+{"fn": "normalize_url", "args": ["HTTPS://Example.COM:443/a?b=1#frag"]}
+{"fn": "normalize_url", "args": ["http://example.com:80"]}
+{"fn": "normalize_url", "args": ["  https://example.com/path  "]}
+{"fn": "normalize_url", "args": [""]}
+{"fn": "normalize_url", "args": ["not a url"]}
+{"fn": "is_url_scraped", "args": ["https://en.wikipedia.org/wiki/Main_Page"]}
+{"fn": "is_url_scraped", "args": ["https://example.com/never-scraped"]}
+{"fn": "normalize_url", "args": ["\u0000http://example.com"]}
+{"fn": "normalize_url", "args": ["http://example.com:+80"]}
+{"fn": "normalize_url", "args": ["http://example.com:99999999999999999999"]}

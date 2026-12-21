@@ -1,0 +1,445 @@
+{"fn": "validate_url", "args": ["﻿bom"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["ab"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["😀"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a:b:cé"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["Hello World"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["trailing."], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["日本語のテキスト"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["line1\nline2"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["ns:key.path"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["straße"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["hello"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["hello world"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["é"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["abc"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["key_name-1"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a:b:cstraße"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["helloline1\nline2"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["src/a/b.ts"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["ns:key.path{name} has {count} items"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["HELLO"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["İstanbul"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["日本語のテキストünïcödé"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["İstanbulHELLO"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["emoji 👍🏽 mix"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["./x/**/*.json"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a.b.c"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["{name} has {count} items"], "ok": false, "post": true}
+{"fn": "validate_url", "args": [".leading"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a..b"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a:b:ckey_name-1"], "ok": false, "post": true}
+{"fn": "validate_url", "args": [".leadingsrc/a/b.ts"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["tab\tseparatedsrc/a/b.ts"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a:b:c:"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a😀b😀c"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["ünïcödétrailing."], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["HELLOns:key.path"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["tab\tseparated"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["HELLO:"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["ΣΊΣΥΦΟΣ{name} has {count} items"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["日本語のテキストkey_name-1"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["  padded  "], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["tab\tseparated{name} has {count} items"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["tab\tseparateda:b:c"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["éstraße"], "ok": false, "post": true}
+{"fn": "validate_url", "args": [""], "ok": false, "post": true}
+{"fn": "validate_url", "args": [".leading.leading"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["aline1\nline2"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["ΣΊΣΥΦΟΣ日本語のテキスト"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a:b:c"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["hello{name} has {count} items"], "ok": false, "post": true}
+{"fn": "validate_url", "args": [":"], "ok": false, "post": true}
+{"fn": "validate_url", "args": [":ΣΊΣΥΦΟΣ"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["ΣΊΣΥΦΟΣ"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["{name} has {count} itemsa..b"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["line1\nline2ΣΊΣΥΦΟΣ"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["😀emoji 👍🏽 mix"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["HELLOabc"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a.b.ckey_name-1"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["src/a/b.tshello"], "ok": false, "post": true}
+{"fn": "validate_url", "args": [":tab\tseparated"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["ünïcödé"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["hellokey_name-1"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["日本語のテキストa:b:c"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["{name} has {count} itemskey_name-1"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["ΣΊΣΥΦΟΣ😀"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["straßea:b:c"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a😀b😀ckey_name-1"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["ns:key.pathns:key.path"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["abtrailing."], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["Hello Worlda"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["straßeé"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["abHello World"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a..bHELLO"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["abc﻿bom"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["😀a😀b😀c"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["straße./x/**/*.json"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["﻿bomsrc/a/b.ts"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["tab\tseparatedHELLO"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["éa"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["line1\nline2ab"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["./x/**/*.jsonab"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["﻿bom﻿bom"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["trailing.abc"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["aa..b"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["emoji 👍🏽 mix{name} has {count} items"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a..ba..b"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["line1\nline2HELLO"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["trailing.ünïcödé"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["src/a/b.tsa..b"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["src/a/b.ts./x/**/*.json"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["emoji 👍🏽 mix./x/**/*.json"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["  padded  key_name-1"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["日本語のテキスト./x/**/*.json"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["tab\tseparateda..b"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["hello worldns:key.path"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["abchello world"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["emoji 👍🏽 mixhello"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["éa:b:c"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["abca😀b😀c"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["abc:"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a..ba.b.c"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["{name} has {count} items{name} has {count} items"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["日本語のテキスト{name} has {count} items"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a😀b😀c./x/**/*.json"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["İstanbulΣΊΣΥΦΟΣ"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["ünïcödéab"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["😀😀"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a:b:ctab\tseparated"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["key_name-1key_name-1"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["{name} has {count} itemsa:b:c"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["src/a/b.ts  padded  "], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a.b.cΣΊΣΥΦΟΣ"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["éemoji 👍🏽 mix"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["emoji 👍🏽 mixa"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["emoji 👍🏽 mixa😀b😀c"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["HELLOa"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["hello worlda.b.c"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["hello world:"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["emoji 👍🏽 mixa..b"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["hello worldtrailing."], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["Hello Worldhello world"], "ok": false, "post": true}
+{"fn": "validate_url", "args": [":﻿bom"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["helloab"], "ok": false, "post": true}
+{"fn": "validate_url", "args": [":emoji 👍🏽 mix"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["./x/**/*.json﻿bom"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["{name} has {count} itemsİstanbul"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a😀b😀ctrailing."], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["straßestraße"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["{name} has {count} items日本語のテキスト"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["key_name-1  padded  "], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a..bΣΊΣΥΦΟΣ"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["trailing.tab\tseparated"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a:b:ctrailing."], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["ünïcödéİstanbul"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["ns:key.pathHELLO"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["﻿bomtab\tseparated"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["😀:"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["  padded  ab"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["trailing.src/a/b.ts"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["İstanbulkey_name-1"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["./x/**/*.jsonstraße"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["abhello world"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a..bünïcödé"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["ünïcödéHELLO"], "ok": false, "post": true}
+{"fn": "validate_url", "args": [":é"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["éİstanbul"], "ok": false, "post": true}
+{"fn": "validate_url", "args": [".leadingΣΊΣΥΦΟΣ"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["hello😀"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a😀b😀cHELLO"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["abünïcödé"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a😀b😀chello world"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["ΣΊΣΥΦΟΣHello World"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["key_name-1a😀b😀c"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["tab\tseparatedHello World"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["日本語のテキストé"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["﻿bomHELLO"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["helloa:b:c"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a{name} has {count} items"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["ns:key.pathemoji 👍🏽 mix"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a:b:chello world"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a日本語のテキスト"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["tab\tseparatedline1\nline2"], "ok": false, "post": true}
+{"fn": "validate_url", "args": [":a😀b😀c"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["tab\tseparatedhello world"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["tab\tseparated﻿bom"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["akey_name-1"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["ns:key.path./x/**/*.json"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["Hello Worldtrailing."], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["abHELLO"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["straßea"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["ab﻿bom"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["ΣΊΣΥΦΟΣ  padded  "], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["  padded  ./x/**/*.json"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["İstanbulé"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["HELLOtab\tseparated"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["ΣΊΣΥΦΟΣHELLO"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["helloa😀b😀c"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["trailing.{name} has {count} items"], "ok": false, "post": true}
+{"fn": "validate_url", "args": [":hello world"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a..btrailing."], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["{name} has {count} items:"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a😀b😀cabc"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["Hello Worldkey_name-1"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["日本語のテキスト:"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a😀b😀ctab\tseparated"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["src/a/b.tsünïcödé"], "ok": false, "post": true}
+{"fn": "validate_url", "args": [":a"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["Hello Worldİstanbul"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["straßehello world"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["line1\nline2{name} has {count} items"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a😀b😀c﻿bom"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["ΣΊΣΥΦΟΣtab\tseparated"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a.b.cHELLO"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["HELLOİstanbul"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["日本語のテキストns:key.path"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["{name} has {count} itemsstraße"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["﻿bomhello"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["ns:key.pathHello World"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["日本語のテキストa.b.c"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["héllo wörld"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["👍🏽 thumbs"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["日本語"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["ılık ırmak"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["👨‍👩‍👧 family"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a b"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a😀b"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a²b x½ y①"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["aⅠb Ⅻ"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["a𐐀b 𝐀bc"], "ok": false, "post": true}
+{"fn": "validate_url", "args": ["कि ٣٤"], "ok": false, "post": true}
+{"fn": "scrape_from_web", "args": ["日本語のテキスト"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["😀"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["HELLO"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": [""], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["é"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["ΣΊΣΥΦΟΣ"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["abc"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["ünïcödé"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["tab\tseparateda..b"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["ns:key.path"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["hello"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": [".leading"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["Hello Worldtab\tseparated"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a😀b😀c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["{name} has {count} items"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["Hello World"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a..b"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["./x/**/*.json"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": [":"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["src/a/b.ts"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["emoji 👍🏽 mix"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["key_name-1"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["﻿bom"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["straße"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["İstanbul"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a:b:c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["  padded  "], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["line1\nline2:"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["hello worldabc"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["tab\tseparated"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["HELLOΣΊΣΥΦΟΣ"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["hello world"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["abΣΊΣΥΦΟΣ"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["é日本語のテキスト"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["abca.b.c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["line1\nline2straße"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["﻿bomHello World"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["ab😀"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["İstanbul{name} has {count} items"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a.b.csrc/a/b.ts"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["aba"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["😀abc"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a..ba.b.c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": [".leadinghello"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["./x/**/*.json:"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["trailing."], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a.b.c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": [".leading{name} has {count} items"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["line1\nline2"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["abİstanbul"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["aba..b"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": [".leading﻿bom"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["straße{name} has {count} items"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a.b.cline1\nline2"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["ab"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["日本語のテキストab"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["日本語のテキストa:b:c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["İstanbultrailing."], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["line1\nline2ünïcödé"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": [":trailing."], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["./x/**/*.jsonkey_name-1"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a..bstraße"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a😀b😀c  padded  "], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["ans:key.path"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["line1\nline2ns:key.path"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["emoji 👍🏽 mixsrc/a/b.ts"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["line1\nline2emoji 👍🏽 mix"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a.b.chello"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["Hello Worldé"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["straßeHello World"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["İstanbulstraße"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["İstanbulΣΊΣΥΦΟΣ"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": [".leadinga..b"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["straßeİstanbul"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["line1\nline2a"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["hellohello"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["tab\tseparated./x/**/*.json"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["  padded  a.b.c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["src/a/b.ts  padded  "], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["😀HELLO"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["aé"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a.b.cünïcödé"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a.b.c:"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["./x/**/*.jsonünïcödé"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["ns:key.pathemoji 👍🏽 mix"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a:b:cabc"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["tab\tseparated日本語のテキスト"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["trailing.HELLO"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["trailing.a😀b😀c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["key_name-1a"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["HELLO:"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["日本語のテキストa.b.c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a日本語のテキスト"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a:b:cns:key.path"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["hello worlda..b"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["日本語のテキストhello world"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a:b:c.leading"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["helloline1\nline2"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["é{name} has {count} items"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["ΣΊΣΥΦΟΣabc"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": [":a.b.c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["HELLO.leading"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["{name} has {count} itemsabc"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["ékey_name-1"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["hellotab\tseparated"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a😀b😀cemoji 👍🏽 mix"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a./x/**/*.json"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a.b.cns:key.path"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["trailing.abc"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["aünïcödé"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["  padded  ns:key.path"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["éa..b"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["HELLOline1\nline2"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["abcİstanbul"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["日本語のテキストa😀b😀c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["abcab"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a..bünïcödé"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["ns:key.pathtrailing."], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["trailing.hello"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a😀b😀ca:b:c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["étab\tseparated"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["hellons:key.path"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["日本語のテキストİstanbul"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["straßehello world"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["ahello"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a:b:ca.b.c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["./x/**/*.jsonhello"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["key_name-1line1\nline2"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["hello日本語のテキスト"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a:b:ca😀b😀c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["abcline1\nline2"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["﻿boma😀b😀c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["src/a/b.ts😀"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["ünïcödé  padded  "], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["hello worldhello world"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["İstanbulHELLO"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["éa.b.c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["{name} has {count} itemskey_name-1"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["ünïcödé日本語のテキスト"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["{name} has {count} itemsİstanbul"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["helloa.b.c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["ns:key.pathhello world"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["abc﻿bom"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a..bΣΊΣΥΦΟΣ"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a..b.leading"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["hellosrc/a/b.ts"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a:b:csrc/a/b.ts"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["emoji 👍🏽 mix:"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["ΣΊΣΥΦΟΣ  padded  "], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["日本語のテキストhello"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["trailing.straße"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["hello😀"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["straßetrailing."], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["helloa😀b😀c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["trailing.  padded  "], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["hello{name} has {count} items"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a..bab"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["İstanbulé"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["abca"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["src/a/b.tsa"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["HELLOabc"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["İstanbulkey_name-1"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a😀b😀chello"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["İstanbul.leading"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["{name} has {count} itemsa"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["trailing.Hello World"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["straßeünïcödé"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": [".leadingemoji 👍🏽 mix"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a.b.ca.b.c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": [":./x/**/*.json"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["{name} has {count} itemssrc/a/b.ts"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["Hello World./x/**/*.json"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a:"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["ünïcödéa.b.c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["  padded  ab"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["﻿bom.leading"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["src/a/b.tsemoji 👍🏽 mix"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": [".leadingstraße"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["ΣΊΣΥΦΟΣsrc/a/b.ts"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["trailing.日本語のテキスト"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["ns:key.patha.b.c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["src/a/b.tsa😀b😀c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["helloa:b:c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["HELLOtrailing."], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a..bİstanbul"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["ns:key.path﻿bom"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["éemoji 👍🏽 mix"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a😀b😀ca😀b😀c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a😀b😀c{name} has {count} items"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["ünïcödéline1\nline2"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["Hello Worlda.b.c"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a😀b😀csrc/a/b.ts"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["ΣΊΣΥΦΟΣab"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["emoji 👍🏽 mixtab\tseparated"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a.b.c{name} has {count} items"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["İstanbulab"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["src/a/b.ts日本語のテキスト"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["abcHello World"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["abns:key.path"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["héllo wörld"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["👍🏽 thumbs"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["日本語"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["ılık ırmak"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["👨‍👩‍👧 family"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a b"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a😀b"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a²b x½ y①"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["aⅠb Ⅻ"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["a𐐀b 𝐀bc"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "scrape_from_web", "args": ["कि ٣٤"], "error": "ValueError: Invalid URL provided.", "post": true}
+{"fn": "validate_url", "args": ["https://example.com"], "ok": true, "post": true,"from":{"source":"inputs","line":1,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\scrapper-rs\\inputs.jsonl"}}
+{"fn": "validate_url", "args": ["http://example.com:8080/path?q=1"], "ok": true, "post": true,"from":{"source":"inputs","line":2,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\scrapper-rs\\inputs.jsonl"}}
+{"fn": "validate_url", "args": ["ftp://example.com"], "ok": false, "post": true,"from":{"source":"inputs","line":3,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\scrapper-rs\\inputs.jsonl"}}
+{"fn": "validate_url", "args": ["http://"], "ok": false, "post": true,"from":{"source":"inputs","line":4,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\scrapper-rs\\inputs.jsonl"}}
+{"fn": "validate_url", "args": ["http://:80"], "ok": false, "post": true,"from":{"source":"inputs","line":5,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\scrapper-rs\\inputs.jsonl"}}
+{"fn": "validate_url", "args": ["https://user@example.com"], "ok": true, "post": true,"from":{"source":"inputs","line":6,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\scrapper-rs\\inputs.jsonl"}}
+{"fn": "validate_url", "args": ["  https://example.com  "], "ok": true, "post": true,"from":{"source":"inputs","line":7,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\scrapper-rs\\inputs.jsonl"}}
+{"fn": "validate_url", "args": ["https://exa mple.com"], "ok": false, "post": true,"from":{"source":"inputs","line":8,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\scrapper-rs\\inputs.jsonl"}}
+{"fn": "validate_url", "args": ["http://127.0.0.1:8765/basic.html"], "ok": true, "post": true,"from":{"source":"inputs","line":9,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\scrapper-rs\\inputs.jsonl"}}
+{"fn": "scrape_from_web", "args": ["https://mail.google.com"], "error": "ValueError: Gmail requires OAuth/Gmail API; raw HTTP scraping will only hit a login page.", "post": true,"from":{"source":"inputs","line":10,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\scrapper-rs\\inputs.jsonl"}}
+{"fn": "scrape_from_web", "args": ["http://127.0.0.1:8765/basic.html"], "ok": {"final_url": "http://127.0.0.1:8765/basic.html", "title": "Basic  Page", "text": "Basic Page Main Heading Sub & Heading First paragraph of content. Second paragraph here. spaced across lines"}, "post": true,"from":{"source":"inputs","line":11,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\scrapper-rs\\inputs.jsonl"}}
+{"fn": "scrape_from_web", "args": ["http://127.0.0.1:8765/malformed.html"], "ok": {"final_url": "http://127.0.0.1:8765/malformed.html", "title": "Malformed", "text": "Malformed one two three bold tail © … 😀"}, "post": true,"from":{"source":"inputs","line":12,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\scrapper-rs\\inputs.jsonl"}}
+{"fn": "scrape_from_web", "args": ["http://127.0.0.1:8765/article.html"], "ok": {"final_url": "http://127.0.0.1:8765/article.html", "title": "Long Article", "text": "Long Article Article This article has a login widget in its sidebar, but its body is long enough that it is clearly not a login page. The scraper should keep the content instead of rejecting the page, because the extracted text is well over two hundred characters and the URL itself does not look like an authentication endpoint. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur."}, "post": true,"from":{"source":"inputs","line":13,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\scrapper-rs\\inputs.jsonl"}}
+{"fn": "scrape_from_web", "args": ["http://127.0.0.1:8765/empty.html"], "ok": {"final_url": "http://127.0.0.1:8765/empty.html", "title": "", "text": ""}, "post": true,"from":{"source":"inputs","line":14,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\scrapper-rs\\inputs.jsonl"}}
+{"fn": "scrape_from_web", "args": ["http://127.0.0.1:8765/login/"], "error": "RuntimeError: Hit a login/auth page instead of target content (final URL: http://127.0.0.1:8765/login/).", "post": true,"from":{"source":"inputs","line":15,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\scrapper-rs\\inputs.jsonl"}}
+{"fn": "scrape_from_web", "args": ["http://127.0.0.1:8765/data.json"], "error": "ValueError: Expected HTML, got Content-Type: application/json", "post": true,"from":{"source":"inputs","line":16,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\scrapper-rs\\inputs.jsonl"}}
+{"fn": "scrape_from_web", "args": ["http://127.0.0.1:8765/huge.html"], "error": "ValueError: Response too large (exceeds 5242880 bytes).", "post": true,"from":{"source":"inputs","line":17,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\scrapper-rs\\inputs.jsonl"}}
+{"fn": "scrape_from_web", "args": ["http://127.0.0.1:8765/redir-login"], "error": "RuntimeError: Hit a login/auth page instead of target content (final URL: http://localhost:8765/login/).", "post": true,"from":{"source":"inputs","line":18,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\scrapper-rs\\inputs.jsonl"}}
+{"fn": "scrape_from_web", "args": ["http://127.0.0.1:8765/weird.html"], "ok": {"final_url": "http://127.0.0.1:8765/weird.html", "title": "Weird & Wonderful", "text": "Weird & Wonderful Cell one Cell two Item A Item B Inline bold and italic mixed. Unicode: café, naïve, 日本語, emoji 😀, combining é. Entities: <tag> & \"quotes\" © € Separator: a b After template. preformatted text text area content"}, "post": true,"from":{"source":"inputs","line":19,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\scrapper-rs\\inputs.jsonl"}}
+{"fn": "validate_url", "args": ["\u0000http://example.com"], "ok": true, "post": true,"from":{"source":"inputs","line":20,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\scrapper-rs\\inputs.jsonl"}}
+{"fn": "validate_url", "args": ["http://example.com:+80"], "ok": false, "post": true,"from":{"source":"inputs","line":21,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\scrapper-rs\\inputs.jsonl"}}
+{"fn": "validate_url", "args": ["http://example.com:99999999999999999999"], "ok": false, "post": true,"from":{"source":"inputs","line":22,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\scrapper-rs\\inputs.jsonl"}}
+{"fn": "scrape_from_web", "args": ["http://127.0.0.1:8765/badlength.html"], "error": "ValueError: Response too large (exceeds 5242880 bytes).", "post": true,"from":{"source":"inputs","line":23,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\scrapper-rs\\inputs.jsonl"}}

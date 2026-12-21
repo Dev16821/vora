@@ -1,0 +1,13 @@
+{
+  "impl": "python",
+  "import_ms": 214.3,
+  "rss_before_mb": 19.5,
+  "rss_after_import_mb": 31.9,
+  "rss_delta_mb": 12.4,
+  "validate_url": { "median_us": 718.61, "best_us": 709.91 },
+  "normalize_url": { "median_us": 742.13, "best_us": 700.62 },
+  "is_url_scraped": { "median_us": 863.62, "best_us": 848.15 },
+  "fetch_clean_html": { "median_us": 50639.05, "best_us": 50049.62 },
+  "check_internet_connection_local": { "median_us": 672759.23, "best_us": 667828.46 },
+  "note": "Per-batch totals: validate_url 223 URLs, normalize_url 220 URLs, is_url_scraped 3 URLs, fetch_clean_html 6 fixture pages, connectivity one probe with 50 ms timeout. The import/RSS delta includes requests, which the backend already imports for local_ai, so the marginal cost inside VORA is smaller."
+}

@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+
+# Rust
+target/
+
+# Runtime data, databases, and logs
+backend/data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.log
+*.pid
+
+# Backups and local environment
+.backup/
+.env
+.env.*
+
+# Temporary test output logs
+all_output.txt
+autonomy_output.txt
+cu_output.txt
+final_output.txt
+full_output*.txt
+pe_output.txt
+pytest_result*.txt
+pytest_suite.txt
+readiness_output.txt
+
+# OS / Editor
+.DS_Store
+Thumbs.db

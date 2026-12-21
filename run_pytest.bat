@@ -1,0 +1,2 @@
+@"C:\Users\Deviprasad\AppData\Local\Programs\Python\Python312\python.exe" -m pytest C:\Users\Deviprasad\Desktop\projects\VORA\backend\tests\ -v --tb=short 2>&1 | findstr /r /c:"^.*PASSED\|^.*FAILED\|^.*ERROR\|test_" > pytest_output.txt
+@"C:\Users\Deviprasad\AppData\Local\Programs\Python\Python312\python.exe" -m pytest C:\Users\Deviprasad\Desktop\projects\VORA\backend\tests\ -v --tb=short 2>&1 > pytest_full_output.txt

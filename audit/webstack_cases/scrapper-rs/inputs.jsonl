@@ -1,0 +1,23 @@
+﻿{"fn": "validate_url", "args": ["https://example.com"]}
+{"fn": "validate_url", "args": ["http://example.com:8080/path?q=1"]}
+{"fn": "validate_url", "args": ["ftp://example.com"]}
+{"fn": "validate_url", "args": ["http://"]}
+{"fn": "validate_url", "args": ["http://:80"]}
+{"fn": "validate_url", "args": ["https://user@example.com"]}
+{"fn": "validate_url", "args": ["  https://example.com  "]}
+{"fn": "validate_url", "args": ["https://exa mple.com"]}
+{"fn": "validate_url", "args": ["http://127.0.0.1:8765/basic.html"]}
+{"fn": "scrape_from_web", "args": ["https://mail.google.com"]}
+{"fn": "scrape_from_web", "args": ["http://127.0.0.1:8765/basic.html"]}
+{"fn": "scrape_from_web", "args": ["http://127.0.0.1:8765/malformed.html"]}
+{"fn": "scrape_from_web", "args": ["http://127.0.0.1:8765/article.html"]}
+{"fn": "scrape_from_web", "args": ["http://127.0.0.1:8765/empty.html"]}
+{"fn": "scrape_from_web", "args": ["http://127.0.0.1:8765/login/"]}
+{"fn": "scrape_from_web", "args": ["http://127.0.0.1:8765/data.json"]}
+{"fn": "scrape_from_web", "args": ["http://127.0.0.1:8765/huge.html"]}
+{"fn": "scrape_from_web", "args": ["http://127.0.0.1:8765/redir-login"]}
+{"fn": "scrape_from_web", "args": ["http://127.0.0.1:8765/weird.html"]}
+{"fn": "validate_url", "args": ["\u0000http://example.com"]}
+{"fn": "validate_url", "args": ["http://example.com:+80"]}
+{"fn": "validate_url", "args": ["http://example.com:99999999999999999999"]}
+{"fn": "scrape_from_web", "args": ["http://127.0.0.1:8765/badlength.html"]}

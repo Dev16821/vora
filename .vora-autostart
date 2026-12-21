@@ -1,0 +1,4 @@
+Presence of this file makes activate.ps1 start the VORA backend
+automatically when the project is activated from a terminal.
+
+Delete this file to disable auto-start, or set VORA_AUTOSTART=0 for one session.

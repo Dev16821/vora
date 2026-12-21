@@ -1,0 +1,35 @@
+{"fn": "check_internet_connection", "args": [{"$undefined": true}], "ok": true, "post": true}
+{"fn": "check_internet_connection", "args": [], "ok": true, "post": true}
+{"fn": "check_internet_connection", "args": [{"$num": "Infinity"}], "error": "ValueError: timeout must be a positive finite number.", "post": true}
+{"fn": "check_internet_connection", "args": [{"$num": "-0"}], "error": "ValueError: timeout must be a positive finite number.", "post": true}
+{"fn": "check_internet_connection", "args": [3.0], "ok": true, "post": true}
+{"fn": "check_internet_connection", "args": [0.0], "error": "ValueError: timeout must be a positive finite number.", "post": true}
+{"fn": "check_internet_connection", "args": [2.0], "ok": true, "post": true}
+{"fn": "check_internet_connection", "args": [1000000], "ok": true, "post": true}
+{"fn": "check_internet_connection", "args": [-1.0], "error": "ValueError: timeout must be a positive finite number.", "post": true}
+{"fn": "check_internet_connection", "args": [1000.0], "ok": true, "post": true}
+{"fn": "check_internet_connection", "args": [0.5], "ok": true, "post": true}
+{"fn": "check_internet_connection", "args": [2147483648], "error": "OverflowError: timeout doesn't fit into C timeval", "post": true}
+{"fn": "check_internet_connection", "args": [10.0], "ok": true, "post": true}
+{"fn": "check_internet_connection", "args": [1.0], "ok": true, "post": true}
+{"fn": "check_internet_connection", "args": [{"$num": "-Infinity"}], "error": "ValueError: timeout must be a positive finite number.", "post": true}
+{"fn": "check_internet_connection", "args": [100], "ok": true, "post": true}
+{"fn": "check_internet_connection", "args": [{"$num": "NaN"}], "error": "ValueError: timeout must be a positive finite number.", "post": true}
+{"fn": "check_internet_connection", "args": [9007199254740992.0], "error": "OverflowError: timestamp out of range for platform time_t", "post": true}
+{"fn": "check_internet_connection", "args": [-2.5], "error": "ValueError: timeout must be a positive finite number.", "post": true}
+{"fn": "check_internet_connection", "args": [42], "ok": true, "post": true}
+{"fn": "check_internet_connection", "args": [-7.5], "error": "ValueError: timeout must be a positive finite number.", "post": true}
+{"fn": "check_internet_connection", "args": [0.1], "ok": true, "post": true}
+{"fn": "check_internet_connection", "args": [0.30000000000000004], "ok": true, "post": true}
+{"fn": "check_internet_connection", "args": [1e+21], "error": "OverflowError: timestamp out of range for platform time_t", "post": true}
+{"fn": "check_internet_connection", "args": [1e-07], "ok": false, "post": true}
+{"fn": "check_internet_connection", "args": [5e-324], "ok": false, "post": true}
+{"fn": "check_internet_connection", "args": [1.7976931348623157e+308], "error": "OverflowError: timestamp out of range for platform time_t", "post": true}
+{"fn": "check_internet_connection", "args": [], "ok": true, "post": true,"from":{"source":"inputs","line":1,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\internet-connection-rs\\inputs.jsonl"}}
+{"fn": "check_internet_connection", "args": [3], "ok": true, "post": true,"from":{"source":"inputs","line":2,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\internet-connection-rs\\inputs.jsonl"}}
+{"fn": "check_internet_connection", "args": [0.5], "ok": true, "post": true,"from":{"source":"inputs","line":3,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\internet-connection-rs\\inputs.jsonl"}}
+{"fn": "check_internet_connection", "args": [0], "error": "ValueError: timeout must be a positive finite number.", "post": true,"from":{"source":"inputs","line":4,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\internet-connection-rs\\inputs.jsonl"}}
+{"fn": "check_internet_connection", "args": [-1], "error": "ValueError: timeout must be a positive finite number.", "post": true,"from":{"source":"inputs","line":5,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\internet-connection-rs\\inputs.jsonl"}}
+{"fn": "check_internet_connection", "args": [1.5], "ok": true, "post": true,"from":{"source":"inputs","line":6,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\internet-connection-rs\\inputs.jsonl"}}
+{"fn": "check_internet_connection", "args": [3000000.0], "error": "OverflowError: timeout doesn't fit into C timeval", "post": true,"from":{"source":"inputs","line":7,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\internet-connection-rs\\inputs.jsonl"}}
+{"fn": "check_internet_connection", "args": [2147484.0], "error": "OverflowError: timeout doesn't fit into C timeval", "post": true,"from":{"source":"inputs","line":8,"file":"C:\\Users\\Deviprasad\\Desktop\\projects\\VORA\\rust\\internet-connection-rs\\inputs.jsonl"}}

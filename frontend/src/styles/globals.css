@@ -1,0 +1,193 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   VORA design tokens
+   Dark is the default theme (.dark on <html>), light theme optional.
+   ============================================================ */
+
+:root {
+  --v-bg: #f6f7fb;
+  --v-surface: #ffffff;
+  --v-card: #ffffff;
+  --v-card2: #eef0f6;
+  --v-line: #e2e5ee;
+  --v-ink: #12141c;
+  --v-muted: #565d70;
+  --v-faint: #8a90a3;
+  --v-accent: #5b4dff;
+  --v-accent-ink: #ffffff;
+  --v-ok: #12855f;
+  --v-warn: #a86a10;
+  --v-err: #cc3a3a;
+  --v-info: #2f6fed;
+  --v-glow: 0 0 0 1px rgb(18 20 28 / 0.04), 0 8px 30px -12px rgb(18 20 28 / 0.18);
+}
+
+.dark {
+  --v-bg: #08090d;
+  --v-surface: #0c0e14;
+  --v-card: #10131b;
+  --v-card2: #161a25;
+  --v-line: #222738;
+  --v-ink: #eef0f6;
+  --v-muted: #9aa1b5;
+  --v-faint: #616879;
+  --v-accent: #8b7cff;
+  --v-accent-ink: #0b0c11;
+  --v-ok: #3ecf9a;
+  --v-warn: #f0b45b;
+  --v-err: #ff6b6b;
+  --v-info: #64a2ff;
+  --v-glow: 0 0 0 1px rgb(255 255 255 / 0.03), 0 12px 40px -16px rgb(0 0 0 / 0.7);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 85% -10%, color-mix(in srgb, var(--v-accent) 8%, transparent), transparent 60%),
+    radial-gradient(900px 500px at -10% 110%, color-mix(in srgb, var(--v-info) 6%, transparent), transparent 60%),
+    var(--v-bg);
+  color: var(--v-ink);
+  font-family: 'Segoe UI Variable Text', 'Segoe UI', Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+  font-feature-settings: 'cv11', 'ss01', 'ss03';
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow: hidden;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--v-accent) 35%, transparent);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--v-faint) 45%, transparent) transparent;
+}
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--v-faint) 35%, transparent);
+  border-radius: 8px;
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background-color: color-mix(in srgb, var(--v-faint) 60%, transparent);
+}
+
+:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--v-accent) 70%, transparent);
+  outline-offset: 2px;
+}
+
+@layer utilities {
+  .glass {
+    background: color-mix(in srgb, var(--v-surface) 72%, transparent);
+    backdrop-filter: blur(18px) saturate(1.2);
+  }
+  .card-shadow {
+    box-shadow: var(--v-glow);
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* ---------- motion ---------- */
+@keyframes vora-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade-up {
+  animation: vora-fade-up 220ms cubic-bezier(0.2, 0.7, 0.3, 1) both;
+}
+
+@keyframes vora-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.82);
+  }
+}
+.animate-pulse-dot {
+  animation: vora-pulse 1.6s ease-in-out infinite;
+}
+
+@keyframes vora-shimmer {
+  from {
+    background-position: -400px 0;
+  }
+  to {
+    background-position: 400px 0;
+  }
+}
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--v-card2) 0%,
+    color-mix(in srgb, var(--v-card2) 60%, var(--v-line)) 50%,
+    var(--v-card2) 100%
+  );
+  background-size: 800px 100%;
+  animation: vora-shimmer 1.4s linear infinite;
+  border-radius: 8px;
+}
+
+@keyframes vora-caret {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+.stream-caret::after {
+  content: '▍';
+  margin-left: 2px;
+  color: var(--v-accent);
+  animation: vora-caret 1s step-end infinite;
+}
+
+@keyframes vora-toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+.animate-toast {
+  animation: vora-toast-in 180ms cubic-bezier(0.2, 0.7, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

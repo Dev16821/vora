@@ -1,0 +1,13 @@
+{
+  "impl": "rust",
+  "import_ms": 7.1,
+  "rss_before_mb": 19.5,
+  "rss_after_import_mb": 20.3,
+  "rss_delta_mb": 0.8,
+  "validate_url": { "median_us": 104.93, "best_us": 104.02 },
+  "normalize_url": { "median_us": 183.65, "best_us": 167.97 },
+  "is_url_scraped": { "median_us": 551.98, "best_us": 496.62 },
+  "fetch_clean_html": { "median_us": 6434.88, "best_us": 6310.24 },
+  "check_internet_connection_local": { "median_us": 248152.26, "best_us": 231984.82 },
+  "note": "Recorded on 2026-12-19 before the Rust tree was removed. Per-batch totals: validate_url 223 URLs, normalize_url 220 URLs, is_url_scraped 3 URLs, fetch_clean_html 6 fixture pages, connectivity one probe with 50 ms timeout."
+}

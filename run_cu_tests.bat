@@ -1,0 +1,2 @@
+cd C:\Users\Deviprasad\Desktop\projects\VORA
+python -m pytest backend\tests\test_computer_use_planner_executor.py backend\tests\test_computer_use_integration.py backend\tests\test_computer_use_routes.py backend\tests\test_computer_use_readiness.py -v --tb=short > C:\Users\Deviprasad\Desktop\projects\VORA\cu_output.txt 2>&1

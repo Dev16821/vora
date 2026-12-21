@@ -1,0 +1,194 @@
+{
+  "operations": {
+    "python": {
+      "validate_url": {
+        "n": 300,
+        "median_ms": 0.0009,
+        "p95_ms": 0.0016
+      },
+      "normalize_url": {
+        "n": 300,
+        "median_ms": 0.0015,
+        "p95_ms": 0.0016
+      },
+      "is_url_scraped": {
+        "n": 100,
+        "median_ms": 0.2887,
+        "p95_ms": 0.4195
+      },
+      "fetch_clean": {
+        "n": 30,
+        "median_ms": 1.9673,
+        "p95_ms": 12.7787
+      },
+      "fetch_large": {
+        "n": 10,
+        "median_ms": 282.91,
+        "p95_ms": 298.4637
+      },
+      "store": {
+        "n": 100,
+        "median_ms": 15.9198,
+        "p95_ms": 20.0431
+      }
+    },
+    "rust-oneshot": {
+      "validate_url": {
+        "n": 80,
+        "median_ms": 22.2244,
+        "p95_ms": 26.1357
+      },
+      "normalize_url": {
+        "n": 80,
+        "median_ms": 22.1376,
+        "p95_ms": 23.1743
+      },
+      "is_url_scraped": {
+        "n": 40,
+        "median_ms": 22.2363,
+        "p95_ms": 23.3401
+      },
+      "fetch_clean": {
+        "n": 20,
+        "median_ms": 25.9814,
+        "p95_ms": 31.4992
+      },
+      "fetch_large": {
+        "n": 8,
+        "median_ms": 109.2416,
+        "p95_ms": 130.7595
+      },
+      "store": {
+        "n": 40,
+        "median_ms": 23.8136,
+        "p95_ms": 25.2067
+      }
+    },
+    "rust-persistent": {
+      "validate_url": {
+        "n": 800,
+        "median_ms": 0.1678,
+        "p95_ms": 0.228
+      },
+      "normalize_url": {
+        "n": 800,
+        "median_ms": 0.1732,
+        "p95_ms": 0.237
+      },
+      "is_url_scraped": {
+        "n": 200,
+        "median_ms": 0.3802,
+        "p95_ms": 0.4654
+      },
+      "fetch_clean": {
+        "n": 80,
+        "median_ms": 1.376,
+        "p95_ms": 1.7985
+      },
+      "fetch_large": {
+        "n": 20,
+        "median_ms": 81.1321,
+        "p95_ms": 83.3808
+      },
+      "store": {
+        "n": 200,
+        "median_ms": 15.5346,
+        "p95_ms": 16.4247
+      }
+    }
+  },
+  "concurrency": {
+    "python": {
+      "wall_s": 0.53,
+      "errors": 0
+    },
+    "rust-oneshot": {
+      "wall_s": 0.45,
+      "errors": 0
+    },
+    "rust-persistent": {
+      "wall_s": 0.14,
+      "errors": 0
+    }
+  },
+  "errors": {
+    "invalid URL": {
+      "python": {
+        "error": "RuntimeError: Failed to scrape webpage: Failed to parse: Host 'not a url' contains invalid character ' '"
+      },
+      "rust": {
+        "error": "RuntimeError: Failed to scrape webpage: builder error"
+      }
+    },
+    "unreachable host": {
+      "python": {
+        "error": "RuntimeError: Failed to scrape webpage: HTTPConnectionPool(host='127.0.0.1', port=1): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=1) at 0x23b9bc624b0>, 'Connection to 127.0.0.1 timed out. (connect timeout=2.0)'))"
+      },
+      "rust": {
+        "error": "RuntimeError: Failed to scrape webpage: error sending request for url (http://127.0.0.1:1/)"
+      }
+    },
+    "non-HTML content": {
+      "python": {
+        "error": "ValueError: Expected HTML, got Content-Type: application/json"
+      },
+      "rust": {
+        "error": "ValueError: Expected HTML, got Content-Type: application/json"
+      }
+    },
+    "oversized response": {
+      "python": {
+        "error": "ValueError: Response too large (exceeds 5242880 bytes)."
+      },
+      "rust": {
+        "error": "ValueError: Response too large (exceeds 5242880 bytes)."
+      }
+    },
+    "login page": {
+      "python": {
+        "error": "RuntimeError: Hit a login/auth page instead of target content (final URL: http://127.0.0.1:56158/login/index.html)."
+      },
+      "rust": {
+        "error": "RuntimeError: Hit a login/auth page instead of target content (final URL: http://127.0.0.1:56158/login/index.html)."
+      }
+    },
+    "empty HTML": {
+      "python": {
+        "ok": true,
+        "title": ""
+      },
+      "rust": {
+        "ok": true,
+        "title": ""
+      }
+    },
+    "malformed HTML": {
+      "python": {
+        "ok": true,
+        "title": "Malformed"
+      },
+      "rust": {
+        "ok": true,
+        "title": "Malformed"
+      }
+    }
+  },
+  "memory": {
+    "python": {
+      "rss_delta_mb": 1.0
+    },
+    "rust-oneshot": {
+      "peak_child_mb": 7.1,
+      "samples": 222
+    },
+    "rust-persistent": {
+      "peak_child_mb": 7.1,
+      "samples": 30
+    }
+  },
+  "footprint": {
+    "rust_binary_mb": 1.98,
+    "rust_cargo_packages": 176,
+    "python_extra_packages": "requests (already required by local_ai)"
+  }
+}
